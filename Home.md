@@ -13,3 +13,5 @@ Note that where an element has an argument called `name` you should use `_` for 
 Tested on Chrome, Firefox and Safari.  
 
 Desktop version only - not mobile friendly.  
+
+N.B. Number input fields look funky on Linux version of FireFox = use Chromium.
