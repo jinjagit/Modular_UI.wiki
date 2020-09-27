@@ -2,7 +2,7 @@ Modular UI elements, made with JS + CSS + Webpack. Lightweight and easy to use.
   
 Create UI layouts by specifying UI elements, row by row, within a div.  
 
-View the [example webpage](https://jinjagit.github.io/myUI/).  
+View the [example webpage](https://jinjagit.github.io/Modular_UI/).  
 
 Each row (an element or, in some cases a row of elements) is created using a specific function. See [`uiLayout.js`](https://github.com/jinjagit/Modular_UI/blob/master/src/uiLayout.js) for example usage of these UI-element-creating functions.  
   
