@@ -9,7 +9,7 @@ Format:
 ```javascript
 addText(name, parent, [para1, ...], centered)
 ```
-Example usage (see [uiLayout.js](https://github.com/jinjagit/myUI/blob/master/src/uiLayout.js) for more examples):  
+Example usage (see [uiLayout.js](https://github.com/jinjagit/Modular_UI/blob/master/src/uiLayout.js) for more examples):  
 ```javascript
 let parent = document.getElementById("ui-container");
 
