@@ -1,6 +1,6 @@
 ![title_box](./img/title_box.png)  
   
-`hasAction` and `fontSize` will default to `false` and `35` respectively, if not included in args.  
+`hasAction` and `fontSize` will default to `false` and `35` (px)respectively, if not included in args.  
   
 Format:  
 ```javascript
