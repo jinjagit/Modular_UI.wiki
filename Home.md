@@ -1,3 +1,5 @@
+![ui](./img/ui.png)  
+  
 Modular UI elements, made with JS + CSS + Webpack. Lightweight and easy to use.   
   
 Create UI layouts by specifying UI elements, row by row, within a div.  
