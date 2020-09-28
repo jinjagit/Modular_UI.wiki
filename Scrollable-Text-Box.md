@@ -1,7 +1,7 @@
 ![scroll_text_box](./img/scroll_text.png)  
   
 Fixed height (in text lines), which can be specified.  
-Initial paragraphs can be specified.  
+Paragraphs can be specified &/or set dynamically.  
 `"<br />"` = blank line.  
 Each paragraph will be allocated an id, enabling update or styling of text for specific paragraph(s).  
 `lines` (height) and `paragraphs` will default to `1` and `[]` respectively, if not include in args.  
