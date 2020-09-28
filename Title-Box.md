@@ -1,7 +1,7 @@
 ![title_box](./img/title_box.png)  
   
 `hasAction` and `fontSize` will default to `false` and `35` (px) respectively, if not included in args.  
-`fontSize` applies to title only, subtitle / strapline will always be `<p>` size.
+`fontSize` applies to title only, subtitle / strap-line will always be `<p>` size.
   
 Format:  
 ```javascript
