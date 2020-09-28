@@ -1,7 +1,7 @@
 ![button_row](./img/button_row.png)  
   
 `percentW` (width as a percentage of row width) values must sum to `100` for each row.  
-Can include any number and combination of toggle &/or action buttons. 
+Can include any number and combination of toggle &/or action buttons (providing the name given fits on the button). 
   
 Format:  
 ```javascript
