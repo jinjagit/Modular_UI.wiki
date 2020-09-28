@@ -1,4 +1,4 @@
-You will need `node.js` installed and, optionally, `php` (used for local server - you can use an alternative, or just run index.html directly).  
+You will need `node.js` installed and, optionally, `php` (used for local server - you can use an alternative, or just run `index.html` directly).  
 
 * clone the repo.
 ```  
