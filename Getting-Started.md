@@ -14,4 +14,4 @@ $ cd Modular_UI/dist
 $ php -S 127.0.0.1:8080
 ```
 * view the example UI running locally @ `127.0.0.1:8080`  
-* edit the appropriate files to your taste (see [wiki](https://github.com/jinjagit/Modular_UI/wiki) for details)  
+* edit the appropriate files to your taste (see this [wiki](https://github.com/jinjagit/Modular_UI/wiki) for details)  
