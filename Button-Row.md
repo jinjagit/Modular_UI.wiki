@@ -1,6 +1,6 @@
 ![button_row](./img/button_row.png)  
   
-`percentW` (width as a percentage of row width) values must sum to `100` for row.  
+`percentW` (width as a percentage of row width) values must sum to `100` for each row.  
 Can include any number and combination of toggle &/or action buttons. 
   
 Format:  
