@@ -3,7 +3,7 @@
 Multiple paragraphs can be specified.  
 `"<br />"` = blank line.  
 Each paragraph will be allocated an id, enabling update or styling of text for specific paragraph(s).  
-`centered` will default to `false` if not included in args.  
+`centered` will default to `false`, if not included in args, in which case text will be left-aligned.    
   
 Format:  
 ```javascript
