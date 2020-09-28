@@ -2,7 +2,7 @@
   
 `initial_value`, `min`, `max` and `step` will default to `50.0`, `0.0`, `100.0` & `0.01` respectively, if not included in args.  
 Input field can be used to set exact slider values.  
-Input field updates as slider is moved, but related parameter value is not set until slider is released (or inputted value is entered).  
+Input field updates as slider is moved, but related parameter value is not set until slider is released (or entered in input field).  
   
 Format:  
 ``` javascript
