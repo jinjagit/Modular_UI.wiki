@@ -6,7 +6,7 @@ Create UI layouts by specifying UI elements, row by row, within a div.
 
 View the [example webpage](https://jinjagit.github.io/Modular_UI/).  
 
-Each row (an element or, in some cases a row of elements) is created using a specific function. See this wiki's pages and [`uiLayout.js`](https://github.com/jinjagit/Modular_UI/blob/master/src/uiLayout.js) for example usage of these UI-element-creating functions.  
+Each row (an element or, in some cases, a row of elements) is created using a specific function. See this wiki's pages and [`uiLayout.js`](https://github.com/jinjagit/Modular_UI/blob/master/src/uiLayout.js) for example usage of these UI-element-creating functions.  
   
 Parameter values are set in the [`uiParams`](https://github.com/jinjagit/Modular_UI/blob/master/src/params.js) map, and 'action arguments' are passed to the [`uiActions.action(id)`](https://github.com/jinjagit/Modular_UI/blob/master/src/uiActions.js) function. Variable names and ids are based on the string provided as the name of each element (where applicable).  
 
